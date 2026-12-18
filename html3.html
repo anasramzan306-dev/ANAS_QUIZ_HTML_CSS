@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anas Ramzan | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #172554;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 80px 10%;
+            min-height: 350px;
+        }
+
+        h1, h2 {
+            margin-bottom: 20px;
+            color: #172554;
+        }
+
+        p {
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        /* About Section */
+        #about {
+            text-align: center;
+            background-color: white;
+        }
+
+        #about h1 {
+            font-size: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 20px 8px;
+            padding: 12px 25px;
+            background-color: #172554;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background-color: #0284c7;
+        }
+
+        /* Services Section */
+        #services {
+            text-align: center;
+        }
+
+        .services-box {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .service {
+            background-color: white;
+            padding: 30px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px #ccc;
+        }
+
+        .service h3 {
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        /* Resume Section */
+        #resume {
+            background-color: white;
+        }
+
+        #resume ul {
+            margin: 15px 30px;
+            line-height: 2;
+        }
+
+        /* Contact Section */
+        #contact {
+            text-align: center;
+        }
+
+        form {
+            max-width: 500px;
+            margin: auto;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #172554;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #0284c7;
+        }
+
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">Anas.</div>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h1>Hi, I'm Anas Ramzan</h1>
+
+        <h2>Student | Web Developer</h2>
+
+        <p>
+            My name is Anas Ramzan.
+            I am a student and learning HTML,
+            CSS, MS Excel and Canva.
+            My goal is to become a professional
+            web developer and learn new technologies.
+        </p>
+
+        <a href="#contact" class="btn">Hire Me</a>
+
+        <a href="#contact" class="btn">Contact Me</a>
+
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+
+        <h1>My Services</h1>
+
+        <div class="services-box">
+
+            <div class="service">
+                <h3>Web Design</h3>
+                <p>Creating simple and beautiful websites.</p>
+            </div>
+
+            <div class="service">
+                <h3>MS Office</h3>
+                <p>Working with Word, Excel and PowerPoint.</p>
+            </div>
+
+            <div class="service">
+                <h3>Frontend Development</h3>
+                <p>Learning HTML and CSS for website development.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume">
+
+        <h1>My Resume</h1>
+
+        <h2>Education</h2>
+        <p>Computer Course</p>
+
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>MS Excel</li>
+            <li>Canva</li>
+            <li>MS Word</li>
+        </ul>
+
+        <h2>My Projects / Experience</h2>
+
+        <p>
+            I have created a personal resume website
+            using HTML and CSS.
+            I am practicing computer skills and
+            learning web development.
+        </p>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h1>Contact Me</h1>
+
+        <p>Feel free to contact me.</p>
+
+        <form>
+
+            <input type="text"
+            placeholder="Enter Your Name" required>
+
+            <input type="email"
+            placeholder="Enter Your Email" required>
+
+            <textarea rows="5"
+            placeholder="Write Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Anas Ramzan. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
